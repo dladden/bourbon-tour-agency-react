@@ -51,7 +51,7 @@ const Wrapper = styled.div`
   }
   h4 {
     text-decoration: underline;
-    color: var(--clr-primary-9);
+    color: var(--clr-green-dark);
     text-align: center;
   }
 

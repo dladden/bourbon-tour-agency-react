@@ -7,8 +7,8 @@ import { email_link } from "../utils/constants";
 import { callClickTag } from "../utils/googleAds";
 //Component responsible for the OwnerCard used in Contact page
 const OwnerCard = () => {
-  const phoneDisplay = '(502) 216-0678'; //HERE display format
-  const phoneHref = 'tel:15022160678'; //HERE tap-to-call
+  const phoneDisplay = '(502) 216-4530'; //HERE display format
+  const phoneHref = 'tel:15022164530'; //HERE tap-to-call
 
   const emailHref = `mailto:${email_link}`;
   const handleCallClick = () => {
